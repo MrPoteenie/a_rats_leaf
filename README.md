@@ -9,3 +9,8 @@ you press b to blow leafs, and there are rats sort of i guess
 - scrolling select system has been implemented into the shops selecteion (tho there is one bug)
 - start screen
 - background art
+
+# what 1.0.1 added
+
+- 1.0.1 has been built correctly so you can actually play :HOORAY:
+- scrolling bug has been fixed!
