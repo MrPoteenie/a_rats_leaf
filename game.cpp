@@ -190,7 +190,8 @@ void stats(){
 int main(){
     InitWindow(winWidth, winHeight, "a rats leaf");
     SetTargetFPS(60);
-    
+    ChangeDirectory(GetApplicationDirectory());
+
     bool no_leafs = false;
 
     // -----------------------
