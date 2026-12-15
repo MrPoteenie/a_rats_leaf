@@ -14,3 +14,6 @@ you press b to blow leafs, and there are rats sort of i guess
 
 - 1.0.1 has been built correctly so you can actually play :HOORAY:
 - scrolling bug has been fixed!
+
+# windows and Macos
+- these are available in the releases
